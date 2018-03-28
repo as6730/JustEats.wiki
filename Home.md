@@ -1,6 +1,6 @@
 Welcome to the JustEats wiki!
 
-# JustEats proposal
+# JustEats Proposal
 
 [JustEats Heroku]() (this link doesn’t work yet)
 
