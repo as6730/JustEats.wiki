@@ -1,4 +1,4 @@
-```
+```javascript
 {
   entities: {
     restaurants: {
@@ -18,6 +18,23 @@
         description: "For 28 years, Acquerello has offered an unparalleled Italian fine-dining experience in San Francisco’s Nob Hill neighborhood.",
       }
     },
+    reviews: {
+      1: {
+        id: 1,
+        user_id: 4,
+        description: "Loved the food and service.",
+      },
+      2: {
+        id: 2,
+        user_id: 23,
+        description: "Wished that the service had been better.",
+      },
+      3: {
+        id: 3,
+        user_id: 13,
+        description: "Definitely taking my girlfriend here!",
+      },
+    }, 
     user: {
       id: 11,
       username: "asav",
