@@ -127,7 +127,7 @@
 | Column Name     | Data Type     | Details                                                  |
 | ----------------|---------------| ---------------------------------------------------------|
 | `id`              | integer       | not null, primary key                                    |
-| `name`            | string        | not null                                                 |                                    
+| `name`            | string        | not null, unique                                    |                                    
 
 * has_many restaurants (through cuisine join)
 
@@ -144,7 +144,7 @@
 | Column Name     | Data Type     | Details                                                  |
 | ----------------|---------------| ---------------------------------------------------------|
 | `id`              | integer       | not null, primary key                                    |
-| `name`            | string        | not null                                                 |   
+| `name`            | string        | not null, unique                                       |   
 
 * has_many restaurants (through payment_option join)
 
@@ -161,7 +161,7 @@
 | Column Name     | Data Type     | Details                                                  |
 | ----------------|---------------| ---------------------------------------------------------|
 | `id`              | integer       | not null, primary key                                    |
-| `name`            | string        | not null                                                 |                                    
+| `name`            | string        | not null, unique                                              |                                    
 
 * has_many restaurants through tag join 
 
