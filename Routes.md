@@ -1,3 +1,6 @@
+### HTML Routes
+* `GET /StaticPagesController#root`
+
 ### Frontend Routes
 
 * `/` root (homepage)
