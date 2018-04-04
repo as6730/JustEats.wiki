@@ -36,7 +36,7 @@
 
 * has_one location, (references location)
 * has_one menu, (references menu)
-* has_many photos
+* has_many photos, (references photos)
 * has_many users, (through favorites)
 * has_many tags, (through tag join)
 * has_many reviews
