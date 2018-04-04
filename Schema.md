@@ -6,6 +6,7 @@
 | `firstname`       | string        | not null                                                 |
 | `lastname`        | string        | not null                                                 |
 | `username`        | string        | not null, indexed, unique                                |
+| `email` | string        | not null                                                 |
 | `password_digest` | string        | not null                                                 |
 | `session_token`   | string        | not null, indexed, unique                                |
 | `country_code`    | string        | optional                                                 |
