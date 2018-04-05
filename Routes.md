@@ -35,6 +35,5 @@
 * `DELETE /api/reservations/:id` - delete the reservation
 
 `reviews`
-* `GET /api/reviews/:id` - returns a specific review
 * `PATCH /api/reviews/:id` - edit a specific review
 * `DELETE /api/reviews/:id` - deletes a specific review
