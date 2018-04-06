@@ -14,7 +14,7 @@
         "executiveChef": null,
         "priceRange": null,
         "privatePartyFacilities": null,
-        "private_party_contact": null,
+        "privatePartyContact": null,
         "reservations": [
             {
                 "id": 3,
