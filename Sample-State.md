@@ -6,32 +6,32 @@
         "id": 1,
         "name": "Il Cantinori",
         "description": "Italian",
-        "phone_number": null,
-        "website_link": null,
+        "phoneNumber": null,
+        "websiteLink": null,
         "hours": null,
-        "dining_style": null,
-        "dress_code": null,
-        "executive_chef": null,
-        "price_range": null,
-        "private_party_facilities": null,
+        "diningStyle": null,
+        "dressCode": null,
+        "executiveChef": null,
+        "priceRange": null,
+        "privatePartyFacilities": null,
         "private_party_contact": null,
         "reservations": [
             {
                 "id": 3,
-                "party_size": 4,
+                "partySize": 4,
                 "date": "2018-05-11",
                 "points": 200,
-                "user_id": 3,
-                "restaurant_id": 1,
-                "created_at": "2018-04-06T05:32:46.187Z",
-                "updated_at": "2018-04-06T05:32:46.187Z"
+                "userId": 3,
+                "restaurantId": 1,
+                "createdAt": "2018-04-06T05:32:46.187Z",
+                "updatedAt": "2018-04-06T05:32:46.187Z"
             }
         ],
         "reviews": [],
-        "payment_options": [],
+        "paymentOptions": [],
         "cuisines": [],
         "favorites": [],
-        "restaurant_tags": [],
+        "restaurantTags": [],
         "photos": [],
         "location": null
     },
@@ -49,17 +49,17 @@
     reviews: {
       1: {
         id: 1,
-        user_id: 4,
+        userId: 4,
         description: "Loved the food and service.",
       },
       2: {
         id: 2,
-        user_id: 23,
+        userId: 23,
         description: "Wished that the service had been better.",
       },
       3: {
         id: 3,
-        user_id: 13,
+        userId: 13,
         description: "Definitely taking my girlfriend here!",
       },
     }, 
@@ -70,7 +70,7 @@
         // the reservation object
         1: {
           id: 1,
-          restaurant_id: 3
+          restaurantId: 3
         },
       }
     }
@@ -78,7 +78,7 @@
   ui: {
     loading: true/false,
     // if you select a restaurant, the other view needs to know which one you picked
-    selected_restaurant_id: 2
+    selectedRestaurantId: 2
   },
   errors: {
     login: ["Incorrect username/password combination"]
