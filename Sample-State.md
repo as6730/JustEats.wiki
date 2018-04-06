@@ -2,11 +2,39 @@
 {
   entities: {
     restaurants: {
-      1: {
-        id: 1,
-        name: "Il Mulino",
-        description: "For nearly 35 years, Il Mulino New York has prepared authentic Abruzzese cuisine with unparalleled service.",
-      },
+    "1": {
+        "id": 1,
+        "name": "Il Cantinori",
+        "description": "Italian",
+        "phone_number": null,
+        "website_link": null,
+        "hours": null,
+        "dining_style": null,
+        "dress_code": null,
+        "executive_chef": null,
+        "price_range": null,
+        "private_party_facilities": null,
+        "private_party_contact": null,
+        "reservations": [
+            {
+                "id": 3,
+                "party_size": 4,
+                "date": "2018-05-11",
+                "points": 200,
+                "user_id": 3,
+                "restaurant_id": 1,
+                "created_at": "2018-04-06T05:32:46.187Z",
+                "updated_at": "2018-04-06T05:32:46.187Z"
+            }
+        ],
+        "reviews": [],
+        "payment_options": [],
+        "cuisines": [],
+        "favorites": [],
+        "restaurant_tags": [],
+        "photos": [],
+        "location": null
+    },
       2: {
         id: 2,
         name: "Boulevard",
