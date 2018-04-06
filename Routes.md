@@ -28,6 +28,7 @@
 * `POST /api/restaurants/:id/reservation` - create a reservation for a specific restaurant
 * `GET /api/restaurants/:id/reviews` -  returns restaurant's reviews
 * `POST /api/restaurants/:id/reviews` - create a review for a specific restaurant
+* `POST /api/restaurants/:id/favorite` - make a restaurant a favorite
 
 `reservations`
 * `GET /api/reservations/:id` - returns the reservation
