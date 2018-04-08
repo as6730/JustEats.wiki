@@ -1,67 +1,136 @@
 ```javascript
 {
   entities: {
-    restaurants: {
-    "1": {
+"restaurant": {
         "id": 1,
-        "name": "Il Cantinori",
-        "description": "Italian",
-        "phoneNumber": null,
-        "websiteLink": null,
-        "hours": null,
+        "name": "Dinner",
+        "description": "Waterbar is a seafood-centric restaurant located on the waterfront with spectacular panoramic views of the bay and city skyline, exceptional design, and a menu of the freshest sustainable fish and seafood.",
+        "phoneNumber": "(415) 284-9922",
+        "websiteLink": "http://www.waterbarsf.com/",
+        "hours": "Dinner Menu: Sunday - Monday 5:30pm - 9:30pm",
         "diningStyle": null,
-        "dressCode": null,
-        "executiveChef": null,
-        "priceRange": null,
+        "dressCode": "Casual Elegant",
+        "executiveChef": "Parke Ulrich",
+        "priceRange": "$50 and over",
         "privatePartyFacilities": null,
         "privatePartyContact": null,
-        "reservations": [
+        "location": {
+            "id": 1,
+            "latitude": 38.8951,
+            "longitude": -77.0364,
+            "address": null,
+            "neighborhood": null,
+            "cross_street": null,
+            "parking_details": null,
+            "location_image_url": null,
+            "restaurant_id": 1,
+            "created_at": "2018-04-08T00:45:21.601Z",
+            "updated_at": "2018-04-08T00:45:21.601Z"
+        },
+        "menu": {
+            "id": 1,
+            "name": "Dinner",
+            "last_update": "2010-10-12",
+            "restaurant_id": 1,
+            "created_at": "2018-04-08T00:52:24.843Z",
+            "updated_at": "2018-04-08T00:52:24.843Z"
+        },
+        "menuSections": [
             {
-                "id": 3,
-                "partySize": 4,
-                "date": "2018-05-11",
-                "points": 200,
-                "userId": 3,
-                "restaurantId": 1,
-                "createdAt": "2018-04-06T05:32:46.187Z",
-                "updatedAt": "2018-04-06T05:32:46.187Z"
+                "1": {
+                    "id": 1,
+                    "title": "The Steaks",
+                    "description": "California Cattle, Grass-Fed, Grain Finished, Then Dry-Aged for Succulent Flavor",
+                    "dishes": [
+                        {
+                            "1": {
+                                "id": 1,
+                                "name": "Porterhouse",
+                                "price": "$85.00",
+                                "description": "32 oz"
+                            }
+                        },
+                        {
+                            "2": {
+                                "id": 2,
+                                "name": "Boneless Ribeye",
+                                "price": "$65.00",
+                                "description": "14 oz"
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "2": {
+                    "id": 2,
+                    "title": "Sides",
+                    "description": null,
+                    "dishes": [
+                        {
+                            "3": {
+                                "id": 3,
+                                "name": "Kennebec Fries",
+                                "price": "$8.00",
+                                "description": "Russian Dressing"
+                            }
+                        }
+                    ]
+                }
             }
         ],
-        "reviews": [],
-        "paymentOptions": [],
-        "cuisines": [],
-        "favorites": [],
-        "restaurantTags": [],
-        "photos": [],
-        "location": null
-    },
-      2: {
-        id: 2,
-        name: "Boulevard",
-        description: "Since its opening in 1993, Boulevard restaurant has been hailed as one of the best restaurants in San Francisco.",
-      },
-      3: {
-        id: 3,
-        name: "Acquerello",
-        description: "For 28 years, Acquerello has offered an unparalleled Italian fine-dining experience in San Francisco’s Nob Hill neighborhood.",
-      }
-    },
-    reviews: {
-      1: {
-        id: 1,
-        userId: 4,
-        description: "Loved the food and service.",
-      },
-      2: {
-        id: 2,
-        userId: 23,
-        description: "Wished that the service had been better.",
-      },
-      3: {
-        id: 3,
-        userId: 13,
-        description: "Definitely taking my girlfriend here!",
-      },
+        "reviews": {
+            "1": {
+                "id": 1,
+                "username": "Al",
+                "body": "Would definitely return for the mashed potatoes",
+                "rating": 5
+            },
+            "2": {
+                "id": 2,
+                "username": "Al",
+                "body": "Would definitely return for the steak",
+                "rating": 4
+            }
+        },
+        "reservations": {
+            "1": {
+                "id": 1,
+                "partySize": 3,
+                "date": "0010-12-18",
+                "points": 1000
+            },
+            "2": {
+                "id": 2,
+                "partySize": 2,
+                "date": "2018-08-12",
+                "points": 300
+            }
+        },
+        "photos": {
+            "1": {
+                "id": 1,
+                "url": "https://resizer.otstatic.com/v2/photos/large/24383482.jpg"
+            },
+            "2": {
+                "id": 2,
+                "url": "https://resizer.otstatic.com/v2/photos/large/25038181.jpg"
+            }
+        },
+        "cuisines": {
+            "1": {
+                "id": 1,
+                "name": "American"
+            },
+            "2": {
+                "id": 2,
+                "name": "Steakhouse"
+            },
+            "3": {
+                "id": 3,
+                "name": "Californian"
+            }
+        }
     }, 
     user: {
       id: 11,
