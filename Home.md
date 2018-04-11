@@ -2,7 +2,7 @@ Welcome to the JustEats wiki!
 
 # JustEat Proposal
 
-[JustEat Heroku]()
+[JustEat Heroku](https://justeat.herokuapp.com/#/)
 
 + [MVP List](mvp-list)
 + [Schema](schema)
