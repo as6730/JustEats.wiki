@@ -1,8 +1,8 @@
 Welcome to the JustEats wiki!
 
-# JustEats Proposal
+# JustEat Proposal
 
-[JustEats Heroku]() (this link doesn’t work yet)
+[JustEat Heroku]()
 
 + [MVP List](mvp-list)
 + [Schema](schema)
