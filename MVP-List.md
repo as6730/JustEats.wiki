@@ -7,12 +7,12 @@
 1. Users can sign up, login, and logout. 
 2. Users can sample the site through a demo login. 
 3. Users can’t collect points or leave reviews without an account.
-#### Create and Search restaurants (03/05/18-03/07/18, 2 days)
+#### Seed and Search restaurants (03/05/18-03/07/18, 2 days)
   * Adequate styling
   * Smooth, bug-free navigation
   * Seeded with info to demonstrate this feature
 1. Users can search for a variety of restaurants based on their preferences (location, time, party-size).
-2. Logged in restauranteurs can create a page for their restaurant.
+2. Database is seeded.
 #### Reservations (03/08/18-03/10/18, 2 days)
   * Adequate styling
   * Smooth, bug-free navigation
