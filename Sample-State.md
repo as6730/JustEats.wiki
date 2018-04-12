@@ -35,7 +35,7 @@
                 "createdAt": "2018-04-08T00:52:24.843Z",
                 "updatedAt": "2018-04-08T00:52:24.843Z"
             },
-            "menuSections": [
+            "menuSectionIds": [
                 {
                     "1": {
                         "id": 1,
