@@ -19,13 +19,13 @@
   * Seeded with info to demonstrate this feature
 1. Users can create reservations for specific restaurants. 
 2. Users can view a list of their reservations. 
-3. Reservations can be modified. 
 #### Ratings / Reviews (03/10/18-03/11/18, 1 days)
   * Adequate styling
   * Smooth, bug-free navigation
   * Seeded with info to demonstrate this feature
 1. Logged in users can create reviews and post ratings. 
 2. The rating is displayed for each restaurant.
+3. Reviews can be modified. 
 #### Favorites (03/12/18, 0.5 days)
   * Adequate styling
   * Smooth, bug-free navigation
