@@ -29,19 +29,20 @@
           "updatedAt": "2018-04-08T00:45:21.601Z"
         },
         "reviews": {
-        "1": {
-            "id": 1,
-            "username": "Al",
-            "body": "Would definitely return for the maspotatoes",
-            "rating": 5,
-            "restuarantId": 67, 
-        },
-        "2": {
-            "id": 2,
-            "username": "Al",
-            "body": "Would definitely return for the steak",
-            "rating": 4,
-            "restuarantId": 17, 
+          "1": {
+              "id": 1,
+              "username": "Al",
+              "body": "Would definitely return for the maspotatoes",
+              "rating": 5,
+              "restuarantId": 67, 
+          },
+          "2": {
+              "id": 2,
+              "username": "Al",
+              "body": "Would definitely return for the steak",
+              "rating": 4,
+              "restuarantId": 17, 
+          },
         },
         "reservations": {
           "1": {
@@ -78,7 +79,7 @@
             "name": "American"
             "restaurantId": 11,
           },
-          "2": {
+            "2": {
             "id": 2,
             "name": "Steakhouse",
             "restaurantId": 19,
@@ -91,13 +92,8 @@
         "user": {
           "id": 11,
           "username": "asav",
-          "reservations": {
-            // the reservation object
-            1: {
-              "id": 1,
-              "restaurantId": 3
-            },
-          }
+          "reservationIds": [3, 4, 91, 2, 16],
+          "favoriteRestaurantIds": [1, 19, 2, 16, 2],
         },
         "ui": {
           "loading": true/false,
