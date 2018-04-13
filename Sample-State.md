@@ -14,147 +14,103 @@
             "priceRange": "$50 and over",
             "privatePartyFacilities": null,
             "privatePartyContact": null,
-            "location": {
-                "id": 1,
-                "latitude": 38.8951,
-                "longitude": -77.0364,
-                "address": null,
-                "neighborhood": null,
-                "crossStreet": null,
-                "parkingDetails": null,
-                "locationImageUrl": null,
-                "restaurantId": 1,
-                "createdAt": "2018-04-08T00:45:21.601Z",
-                "updatedAt": "2018-04-08T00:45:21.601Z"
-            },
-            "menu": {
-                "id": 1,
-                "name": "Dinner",
-                "lastUpdate": "2010-10-12",
-                "restaurantId": 1,
-                "createdAt": "2018-04-08T00:52:24.843Z",
-                "updatedAt": "2018-04-08T00:52:24.843Z"
-            },
-            "menuSectionIds": [
-                {
-                    "1": {
-                        "id": 1,
-                        "title": "The Steaks",
-                        "description": "California Cattle, Grass-Fed, Grain Finished, Then Dry-Aged for Succulent Flavor",
-                        "dishes": [
-                            {
-                                "1": {
-                                    "id": 1,
-                                    "name": "Porterhouse",
-                                    "price": "$85.00",
-                                    "description": "32 oz"
-                                }
-                            },
-                            {
-                                "2": {
-                                    "id": 2,
-                                    "name": "Boneless Ribeye",
-                                    "price": "$65.00",
-                                    "description": "14 oz"
-                                }
-                            }
-                        ]
-                    }
-                },
-                {
-                    "2": {
-                       "id": 2,
-                        "title": "Sides",
-                        "description": null,
-                        "dishes": [
-                            {
-                                "3": {
-                                    "id": 3,
-                                    "name": "Kennebec Fries",
-                                    "price": "$8.00",
-                                    "description": "Russian Dressing"
-                                }
-                            }
-                        ]
-                    }
-                }
-            ],
-            "reviews": {
-                "1": {
-                    "id": 1,
-                    "username": "Al",
-                    "body": "Would definitely return for the mashed potatoes",
-                    "rating": 5
-                },
-                "2": {
-                    "id": 2,
-                    "username": "Al",
-                    "body": "Would definitely return for the steak",
-                    "rating": 4
-                }
-            },
-            "reservations": {
-                "1": {
-                    "id": 1,
-                    "partySize": 3,
-                    "date": "0010-12-18",
-                    "points": 1000
-                },
-                "2": {
-                    "id": 2,
-                    "partySize": 2,
-                    "date": "2018-08-12",
-                    "points": 300
-                }
-            },
-            "photos": {
-                "1": {
-                    "id": 1,
-                    "url": "https://resizer.otstatic.com/v2/photos/large/24383482.jpg"
-                },
-                "2": {
-                    "id": 2,
-                    "url": "https://resizer.otstatic.com/v2/photos/large/25038181.jpg"
-                }
-            },
-            "cuisines": {
-                "1": {
-                    "id": 1,
-                    "name": "American"
-                },
-                "2": {
-                    "id": 2,
-                    "name": "Steakhouse"
-                },
-                "3": {
-                    "id": 3,
-                    "name": "Californian"
-                }
-            }
-        }, 
-        user: {
-          id: 11,
-          username: "asav",
-          reservations: {
+        },
+        "location": {
+          "id": 1,
+          "latitude": 38.8951,
+          "longitude": -77.0364,
+          "address": null,
+          "neighborhood": null,
+          "crossStreet": null,
+          "parkingDetails": null,
+          "locationImageUrl": null,
+          "restaurantId": 1,
+          "createdAt": "2018-04-08T00:45:21.601Z",
+          "updatedAt": "2018-04-08T00:45:21.601Z"
+        },
+        "reviews": {
+        "1": {
+            "id": 1,
+            "username": "Al",
+            "body": "Would definitely return for the maspotatoes",
+            "rating": 5,
+            "restuarantId": 67, 
+        },
+        "2": {
+            "id": 2,
+            "username": "Al",
+            "body": "Would definitely return for the steak",
+            "rating": 4,
+            "restuarantId": 17, 
+        },
+        "reservations": {
+          "1": {
+            "id": 1,
+            "partySize": 3,
+            "date": "0010-12-18",
+            "points": 1000,
+            "userId": 2, 
+            "restaurantId": 17,
+          },
+          "2": {
+            "id": 2,
+            "partySize": 2,
+            "date": "2018-08-12",
+            "points": 300,
+            "userId": 3, 
+            "restaurantId": 11,
+          }
+        },
+        "photos": {
+          "1": {
+            "id": 1,
+            "url": "https://resizer.otstatic.com/v2/photos/large/24383482.jpg",
+            "restaurantId": 11, 
+          },
+          "2": {
+              "id": 2,
+              "url": "https://resizer.otstatic.com/v2/photos/large/25038181.jpg",
+              "restaurantId": 81, 
+        },
+        "cuisines": {
+          1": {
+            "id": 1,
+            "name": "American"
+            "restaurantId": 11,
+          },
+          "2": {
+            "id": 2,
+            "name": "Steakhouse",
+            "restaurantId": 19,
+          },
+          "3": {
+            "id": 3,
+            "name": "Californian",
+            "restaurantId": 21,
+        }
+        "user": {
+          "id": 11,
+          "username": "asav",
+          "reservations": {
             // the reservation object
             1: {
-              id: 1,
-              restaurantId: 3
+              "id": 1,
+              "restaurantId": 3
             },
           }
         }
       },
-      ui: {
-        loading: true/false,
+      "ui": {
+        "loading": true/false,
         // if you select a restaurant, the other view needs to know which one you picked
-        selectedRestaurantId: 2
+        "selectedRestaurantId": 2
       },
-      errors: {
-        login: ["Incorrect username/password combination"]
+      "errors": {
+        "login": ["Incorrect username/password combination"]
       },
-      session: {
-        id: 83,
-        username: "asav",
+      "session": {
+        "id": 83,
+        "username": "asav",
       }
     }
 ```
