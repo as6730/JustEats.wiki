@@ -20,22 +20,22 @@
 * `GET /api/user/:id/reservations` - returns the user's reservations
 
 `restaurants`
-* `POST /api/restaurants` - create a specific restaurant
-* `DELETE /api/restaurants/:id` - deletes a specific restaurant
 * `GET /api/restaurants` -  returns relevant restaurants (filtered by `data`/`params`)
 * `GET /api/restaurants/:id` - returns the specific restaurant
-* `GET /api/restaurants/:id/availability` - returns the open time slots for a specific restaurant
-* `POST /api/restaurants/:id/reservation` - create a reservation for a specific restaurant
-* `GET /api/restaurants/:id/reviews` -  returns restaurant's reviews
-* `POST /api/restaurants/:id/reviews` - create a review for a specific restaurant
-* `POST /api/restaurants/:id/favorite` - make a restaurant a favorite
-* `DELETE /api/restaurants/:id/favorite` - unlike a restaurant as a favorite
 
 `reservations`
+* `POST /api/restaurants/:id/reservation` - create a reservation for a specific restaurant
 * `GET /api/reservations/:id` - returns the reservation
 * `PATCH /api/reservations/:id` - edit the reservation
 * `DELETE /api/reservations/:id` - delete the reservation
 
 `reviews`
+* `GET /api/restaurants/:id/reviews` -  returns restaurant's reviews
+* `POST /api/restaurants/:id/reviews` - create a review for a specific restaurant
 * `PATCH /api/reviews/:id` - edit a specific review
 * `DELETE /api/reviews/:id` - deletes a specific review
+
+`favorites`
+* `GET /api/getuserfavorites` - get the user's favorites
+* `POST /api/users/addfavorite/:restaurantId` - add a logged in user's favorite (linking it to the restaurant)
+* `DELETE /api/users/removefavorite/:restaurantId` - remove a logged in user's favorite (linking it to the restaurant)
