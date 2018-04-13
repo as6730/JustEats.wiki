@@ -98,19 +98,18 @@
               "restaurantId": 3
             },
           }
+        },
+        "ui": {
+          "loading": true/false,
+          // if you select a restaurant, the other view needs to know which one you picked
+          "selectedRestaurantId": 2
+        },
+        "errors": {
+          "login": ["Incorrect username/password combination"]
+        },
+        "session": {
+          "id": 83,
+          "username": "asav",
         }
-      },
-      "ui": {
-        "loading": true/false,
-        // if you select a restaurant, the other view needs to know which one you picked
-        "selectedRestaurantId": 2
-      },
-      "errors": {
-        "login": ["Incorrect username/password combination"]
-      },
-      "session": {
-        "id": 83,
-        "username": "asav",
-      }
     }
 ```
