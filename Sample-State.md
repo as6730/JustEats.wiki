@@ -73,7 +73,7 @@
               "restaurantId": 81, 
         },
         "cuisines": {
-          1": {
+          "1": {
             "id": 1,
             "name": "American"
             "restaurantId": 11,
