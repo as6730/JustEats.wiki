@@ -6,6 +6,7 @@
 * `/` root (homepage)
 * `/signup` 
 * `/signin`
+* `/myaccount` - shows the logged in user's account information (reservations and favorited restaurants)
 * `/search` - search results (for restaurants)
 * `/restaurant/:restaurantId` - shows a specific restaurant
 * `/restaurant/:restaurantId/review/:reviewId` - shows a specific review for a specific restaurant
